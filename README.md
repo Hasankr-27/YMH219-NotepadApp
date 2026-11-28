@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35543968/README.md)
 # Not Defteri – C# Windows Forms (Dosya İşlemleri + Serileştirme)
 
 YMH 219 Nesne Tabanlı Programlama dersi ek uygulama ödevi kapsamında geliştirilmiş bir not defteri uygulamasıdır. Notlar JSON biçiminde dosyaya serileştirilerek kalıcı olarak saklanır; uygulama kapatılıp açılsa bile notlar korunur.
